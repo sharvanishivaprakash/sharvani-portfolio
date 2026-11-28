@@ -109,13 +109,18 @@
   if (page === "home") renderHome();
   if (page === "project") renderProject();
 
+  // Where a project card goes: its own page when content.js gives one, otherwise the case study page.
+  function projectHref(p) {
+    return p.href || `project.html?p=${encodeURIComponent(p.slug)}`;
+  }
+
   /* ---------- Home ---------- */
 
   function renderHome() {
     $("#work-grid").innerHTML = S.projects
       .map((p) => `
         <article class="project">
-          <a class="project-link" href="project.html?p=${encodeURIComponent(p.slug)}" data-cursor="view" data-cursor-label="Open">
+          <a class="project-link" href="${esc(projectHref(p))}" data-cursor="view" data-cursor-label="Open">
             <div class="project-media">${media(p.image, `${p.title} cover`, `${p.title} cover image`)}${p.hover ? `<img class="project-hover" src="${esc(p.hover)}" alt="" loading="lazy">` : ""}</div>
             <h3>${esc(p.title)}</h3>
             <p class="project-summary">${esc(p.summary)}</p>
@@ -150,6 +155,7 @@
     const slug = new URLSearchParams(location.search).get("p");
     const idx = Math.max(0, S.projects.findIndex((p) => p.slug === slug));
     const p = S.projects[idx];
+    if (p.href) return location.replace(p.href); // a project with a page of its own (e.g. protest/)
     const next = S.projects[(idx + 1) % S.projects.length];
     document.title = `${p.title} — ${S.name}`;
 
@@ -172,7 +178,7 @@
       <dl class="case-meta">${metaList(p.meta)}</dl>
       <figure class="case-hero">${media(p.image, p.title, `${p.title} hero image`)}</figure>
       ${blocks}
-      <a class="case-next" href="project.html?p=${encodeURIComponent(next.slug)}" data-cursor="view" data-cursor-label="Next">
+      <a class="case-next" href="${esc(projectHref(next))}" data-cursor="view" data-cursor-label="Next">
         <span>Next project</span><strong>${esc(next.title)} →</strong>
       </a>`;
   }
@@ -240,7 +246,7 @@
       ${dots}
       <div class="case-end">
         <a class="case-back" href="index.html#work">← All work</a>
-        <a class="case-next" href="project.html?p=${encodeURIComponent(next.slug)}" data-cursor="view" data-cursor-label="Next">
+        <a class="case-next" href="${esc(projectHref(next))}" data-cursor="view" data-cursor-label="Next">
           <span>Next project</span><strong>${esc(next.title)} →</strong>
         </a>
       </div>`;
