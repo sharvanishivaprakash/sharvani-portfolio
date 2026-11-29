@@ -22,6 +22,7 @@ window.SITE = {
 
   // Selected works, in order (two per row). `tags` show under the summary.
   // `hover` is a second image that fades in over the cover when someone hovers the card (null: no swap).
+  // `href` (optional) opens a page of its own instead of project.html?p=<slug> (the protest story lives in /protest).
   projects: [
     {
       slug: "andaaj",
@@ -39,6 +40,16 @@ window.SITE = {
       tags: ["UI/UX", "Data Visualization", "Dashboard Design"],
       image: "assets/final/senselo-cover.webp",
       hover: "assets/final/senselo-hover.webp",
+      meta: { type: "[Project type]", discipline: "[Discipline]", year: "[Year]", team: "[Individual / Team]" }
+    },
+    {
+      slug: "protest",
+      title: "One Voice to a Movement",
+      summary: "Every protest begins the same way. Somebody decides they will not stay silent.",
+      tags: ["Interactive Data Storytelling", "Data Visualization", "Coding"],
+      image: "assets/final/protest-cover.webp",
+      hover: "assets/final/protest-hover.webp",
+      href: "protest/",
       meta: { type: "[Project type]", discipline: "[Discipline]", year: "[Year]", team: "[Individual / Team]" }
     },
     {
