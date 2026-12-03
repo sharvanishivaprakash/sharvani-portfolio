@@ -101,10 +101,10 @@ window.CASE_STUDIES = {
         "alt": "User Interviews · Semi-structured interviews with women managing household meals, navigating health-related dietary changes, and people who have tried nutrition tracking apps. · A few conversations that stayed and reflected my process much better · “Our sugar levels kept going up, even after changing our diet. Our daughter, who was studying food and nutrition, explained how to balance our meals instead of just cutting things out. It took us a while to get used to it, but slowly, it became part of how we ate every day.” · Shoba, 58 years, Homemaker, cooks for 2 · “I used to track every single calorie I ate. It got to a point where even looking at the numbers felt stressful, and I started having a love-hate relationship with food.” · Francina, 36 years, IT working professional , cooks for herself · “I wanted to eat healthier, so I’d look up recipes on YouTube and Google. But all those exac"
       },
       {
-        "src": "assets/andaaj/case/14.webp",
-        "src2x": "assets/andaaj/case/14@2x.webp",
+        "src": "assets/andaaj/case/14.webp?v=50",
+        "src2x": "assets/andaaj/case/14@2x.webp?v=50",
         "h": 1200,
-        "alt": "Teena, 42 years, Teacher , cooks for 5 people · [22] · [15 of 22] · conversations: [x] in person, [y] online · said they could not turn portion advice into what to serve · 35–60 · Asked: “When you read diet advice, how do you use it while cooking?” · participant age range · [ 7 of 10 ] · who had tried a tracking app stopped within [2 weeks] · Only the people who had tried an app. · Their stories gave me a starting point , to rethink how we understand balance, beyond numbers, rules, and measurements."
+        "alt": "Teena, 42 years, Teacher , cooks for 5 people · [22] · [15 of 22] · conversations: [ 7 ] in person, [ 15 ] online · said they could not turn portion advice into what to serve · 35–60 · Asked: “When you read diet advice, how do you use it while cooking?” · participant age range · [ 7 of 10 ] · who had tried a tracking app stopped within [2 weeks] · Only the people who had tried an app. · Their stories gave me a starting point , to rethink how we understand balance, beyond numbers, rules, and measurements."
       },
       {
         "src": "assets/andaaj/case/15.webp",
